@@ -1,0 +1,5 @@
+{
+    "waitForConditionTimeout": 10000,
+    "noteName": "Test Note",
+    "folderName": "Test Folder"
+}

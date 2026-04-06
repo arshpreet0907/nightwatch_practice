@@ -1,0 +1,21 @@
+{
+  "name": "nightwatchproject_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "allure-js-commons": "^3.6.0",
+    "nightwatch": "^3.15.0",
+    "nightwatch-allure": "^1.2.0"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.10"
+  }
+}

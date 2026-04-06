@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites errors="0"
+            failures="0"
+            tests="6">
+
+  <testsuite name="Sauce Demo" id="SwapLaps.spec"
+    errors="0" failures="0" hostname="" package="SwapLaps.spec" skipped="0"
+    tests="6" time="9.588" timestamp="">
+  
+    <testcase name="should login successfully as standard_user" classname="Sauce Demo" time="4.232" assertions="2">
+
+    
+
+    
+    </testcase>
+  
+    <testcase name="should verify add to cart buttons and add all items to cart" classname="Sauce Demo" time="1.413" assertions="3">
+
+    
+
+    
+
+    
+    </testcase>
+  
+    <testcase name="should verify cart count matches product count and proceed to checkout" classname="Sauce Demo" time="0.3420" assertions="2">
+
+    
+
+    
+    </testcase>
+  
+    <testcase name="should fill checkout information and continue" classname="Sauce Demo" time="0.8600" assertions="2">
+
+    
+
+    
+    </testcase>
+  
+    <testcase name="should verify order summary and finish purchase" classname="Sauce Demo" time="1.185" assertions="4">
+
+    
+
+    
+
+    
+
+    
+    </testcase>
+  
+    <testcase name="should verify thank you message and go back to products" classname="Sauce Demo" time="0.3240" assertions="4">
+
+    
+
+    
+
+    
+
+    
+    </testcase>
+  
+
+  
+
+    
+
+  
+  </testsuite>
+</testsuites>

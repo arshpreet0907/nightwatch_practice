@@ -1,0 +1,9 @@
+{
+  "unicorn": {
+    "url": "https://trainee-web-app.azurewebsites.net/auth/login",
+    "user": "test@test.com",
+    "password": "test",
+    "loggedin_title":"UNICORN",
+    "loggedin_url": "https://trainee-web-app.azurewebsites.net/dashboard"
+  }
+}

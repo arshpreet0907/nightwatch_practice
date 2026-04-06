@@ -1,0 +1,27 @@
+{
+  "name": "nightwatchassignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "nightwatch --tag all --reuse-browser --workers=1",
+    "test_serial": "nightwatch --tag all --reuse-browser --serial"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "chromedriver": "^146.0.6",
+    "dotenv": "^17.3.1",
+    "nightwatch": "^3.15.0",
+    "nightwatch-html-reporter": "^2.0.6",
+    "uuid": "^13.0.0",
+    "winston": "^3.19.0"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.20",
+    "days": "^1.1.1",
+    "nightwatch-allure": "^1.2.0"
+  }
+}
